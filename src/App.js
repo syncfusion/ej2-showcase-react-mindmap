@@ -399,6 +399,7 @@ class App extends React.Component {
 
     render() {
         return (<div>
+            <h1>React Mind Map Maker</h1>
             <input type="file" id="fileupload" name="UploadFiles"></input>
             <div className='diagrambuilder-container' >
                 <div className='header navbar'>
